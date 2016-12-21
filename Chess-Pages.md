@@ -3,10 +3,10 @@
 
 <head>
 <title>Board viewer</title>
-<link href="https://sites.google.com/site/rdwikicentral/chess-material/style.css?attredirects=0&d=1" type="text/css" rel="stylesheet"></link>
-<link href="https://sites.google.com/site/rdwikicentral/chess-material/pgn4web.css?attredirects=0&d=1" type="text/css" rel="stylesheet"></link>
-<script src="https://sites.google.com/site/rdwikicentral/chess-material/pgn4web.js?attredirects=0&d=1" type="text/javascript"></script>
-<script src="https://sites.google.com/site/rdwikicentral/chess-material/engine.js?attredirects=0&d=1" type="text/javascript"></script>
+<link href="https://sites.google.com/site/rdwikicentral/chess-material/style.css" type="text/css" rel="stylesheet"></link>
+<link href="https://sites.google.com/site/rdwikicentral/chess-material/pgn4web.css" type="text/css" rel="stylesheet"></link>
+<script src="https://sites.google.com/site/rdwikicentral/chess-material/pgn4web.js" type="text/javascript"></script>
+<script src="https://sites.google.com/site/rdwikicentral/chess-material/engine.js" type="text/javascript"></script>
 
 <script type="text/javascript">
    SetImagePath(""); // use "" path if images are in the same folder as this javascript file
